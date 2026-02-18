@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inventory.API", "Inventory.API\Inventory.API.csproj", "{38312638-3374-4194-BBFC-D1FEECB5F5A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1135KrylovPractical", "1135KrylovPractical\1135KrylovPractical.csproj", "{C7D5B184-0B7A-4171-A695-BAEF7676499C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{38312638-3374-4194-BBFC-D1FEECB5F5A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38312638-3374-4194-BBFC-D1FEECB5F5A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38312638-3374-4194-BBFC-D1FEECB5F5A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38312638-3374-4194-BBFC-D1FEECB5F5A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7D5B184-0B7A-4171-A695-BAEF7676499C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7D5B184-0B7A-4171-A695-BAEF7676499C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7D5B184-0B7A-4171-A695-BAEF7676499C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7D5B184-0B7A-4171-A695-BAEF7676499C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
